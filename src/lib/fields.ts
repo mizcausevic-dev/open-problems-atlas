@@ -45,8 +45,8 @@ export function fieldStyle(field: string): FieldStyle {
 /** Saturated marker colour. Readable as a dot or rule on either ground. */
 export function fieldColor(field: string, dark: boolean): string {
   const { hue } = fieldStyle(field);
-  if (hue === 0) return dark ? '#7f8b98' : '#5b6a75';
-  return dark ? `hsl(${hue} 70% 62%)` : `hsl(${hue} 62% 34%)`;
+  if (hue === 0) return dark ? '#98a3ae' : '#4d5a64';
+  return dark ? `hsl(${hue} 70% 80%)` : `hsl(${hue} 62% 27%)`;
 }
 
 /** Low-chroma background for a field chip. */
